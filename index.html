@@ -1,0 +1,96 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="assets/favicon.svg"><title>AboveDeck Mobile | Charter jobs and crew reviews</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:17px/1.55 system-ui,sans-serif;color:white;background:#091a30;--gold:#e9c58a}h1,h2,p{margin:0}h1,h2{line-height:1.04;letter-spacing:-.05em;font-size:clamp(48px,5vw,88px)}em{color:var(--gold);font-style:normal}a{color:var(--gold);text-underline-offset:5px}a:hover{color:white}.logo{width:clamp(165px,15vw,240px)}svg{stroke:var(--gold);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;fill:none;width:29px;height:29px;flex:none}.eyebrow{text-transform:uppercase;font-size:12px;letter-spacing:.18em;font-weight:650;color:var(--gold)}button,input{font:inherit}button{cursor:pointer}
+.hero{background:linear-gradient(90deg,#061a30ed,#071e3690 40%,#071a3015 80%),linear-gradient(#06162c77,transparent 38%,#06162cc9),url(assets/sea-dreamer-hero.avif) center 44%/cover}
+.wrap{width:min(88%,1330px);margin:auto}
+header,nav,.flex,.tabs,footer,.line{display:flex;align-items:center;justify-content:space-between}
+header{height:90px;border-bottom:1px solid #ffffff44}
+nav{gap:30px;font-size:15px;font-weight:600}
+nav a{text-decoration:none;color:white}nav a:hover{text-decoration:underline}
+.cta{display:inline-block;padding:14px 22px;border-radius:8px;background:var(--gold);color:#091a30;text-decoration:none;font-size:16px;font-weight:650}
+.cta:hover{background:#ffdeaa;color:#091a30}
+.flex{min-height:max(710px,calc(96svh - 90px));padding:50px 0;gap:20px}
+.copy{max-width:46%}h1{font-size:clamp(48px,5.4vw,90px);margin:18px 0 24px}
+.copy p{max-width:39ch;font-size:clamp(17px,1.4vw,22px);color:#eef3fa;text-shadow:0 1px 5px #091a30}
+.tabs{justify-content:start;gap:9px;margin:32px 0 13px;flex-wrap:wrap}
+.tabs button{border-radius:28px;background:#07192cbf;color:white;border:1px solid #ffffff77;padding:12px 18px;font-weight:600;font-size:15px}
+.tabs button[aria-pressed=true],.tabs button:hover{background:var(--gold);color:#091a30;border-color:var(--gold)}
+.hint{font-size:14px;color:#d8e3ef}
+.stage{position:relative;width:448px;height:590px;flex:none;filter:drop-shadow(0 28px 24px #03112677)}
+.phone,.case{position:absolute;background:linear-gradient(105deg,#777,#eee 5%,#666 16%,#252625 44%,#fff 79%,#555 95%);padding:4px;box-shadow:0 2px 2px #0009}
+.phone{right:4px;top:5px;width:286px;height:574px;border-radius:47px;transform:rotate(5deg)}
+.glass{height:100%;background:#091a30;border:8px solid #060708;border-radius:43px;padding:0 14px;color:white;overflow:hidden}
+.status{display:flex;justify-content:space-between;align-items:center;font:bold 11px Arial;padding:8px 8px 16px}
+.status i{background:black;width:78px;height:22px;border-radius:20px}
+.glass .logo{width:130px;display:block;margin:auto}
+.glass h3{font-size:23px;margin:17px 0 3px;letter-spacing:-.04em}
+small{color:#bdcede;font-size:12px}
+.tile{background:#152f50;border-radius:15px;margin:13px 0;overflow:hidden;font-size:15px}
+.tile img{width:100%;object-fit:cover;height:134px;display:block}
+.details{padding:13px}
+.details strong,.details small{display:block}
+.details strong{font-size:18px}
+.details em{font-size:13px;font-weight:bold}
+.btm{border-top:1px solid #ffffff20;display:flex;justify-content:space-around;font-size:11px;color:#bccfe3;text-align:center;padding:11px 0;margin-top:14px}
+.btm svg{display:block;width:21px;height:21px;margin:0 auto 4px}
+.watch{position:absolute;left:-17px;bottom:44px;width:166px;height:192px;transform:rotate(-6deg);filter:drop-shadow(0 15px 12px #0008)}
+.watch:before{content:"";position:absolute;inset:-54px 22px;background:repeating-linear-gradient(#ffffff0c 0 1px,transparent 1px 5px),linear-gradient(90deg,#050d17,#1b3045 10%,#31485e 45%,#0d1a29);border-radius:32px;box-shadow:inset 0 6px 13px #020509}
+.watch:after{content:"";position:absolute;right:-7px;top:50px;background:repeating-linear-gradient(#747576 0 1px,#c6c6c6 1px 3px);width:9px;height:31px;border-radius:3px}
+.case{inset:0;border-radius:41px;padding:5px}
+.case .glass{border-radius:37px;padding:12px 9px;background:linear-gradient(#122e4b,#01070e);font-size:13px}
+.case strong{font-size:18px;line-height:1.14;display:block;margin:9px 0 5px}
+.case b{color:var(--gold);font-size:11px}
+.portrait{width:108px;height:108px;margin:24px auto 0;border-radius:50%;background:url(assets/sample-crew.avif) 33.9% 16%/439%;box-shadow:0 0 0 2px var(--gold)}
+.stars{display:flex;justify-content:center}
+.stars button{font-size:26px;padding:2px;border:none;background:none;color:var(--gold)}
+.stars button.off{color:#8595aa}
+@media(prefers-reduced-motion:no-preference){.phone{animation:float 6s ease-in-out infinite}.watch{animation:float 6s -3s ease-in-out infinite}@keyframes float{50%{translate:0 -9px}}}
+#operators{background:#fbfaf5;color:#102740;padding:clamp(55px,7vw,115px) 0}
+.ops{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:7%}
+.ops .eyebrow{color:#805b1c}
+.ops h2{font-size:clamp(38px,4.2vw,70px);margin:13px 0 24px}
+.ops p{color:#49566a;margin-bottom:26px}
+.dashboard{background:#091a30;padding:25px;color:white;border-radius:24px;box-shadow:0 22px 50px #091a3026}
+.cover{background:linear-gradient(transparent,#091a30dc),url(assets/hero-marina.avif) center/cover;border-radius:14px;padding:80px 18px 12px;font-size:24px;font-weight:bold}
+.line{border-bottom:1px solid #ffffff20;padding:17px 0;gap:14px;font-size:15px}
+.line b{margin-right:auto}.line em{font-size:14px}
+footer{padding:30px 0;font-size:14px}
+@media(max-width:1000px){.stage{zoom:.82}.wrap{width:91%}.flex{min-height:620px}.tabs button{padding:11px 12px;font-size:14px}}
+@media(max-width:760px){
+header{height:68px}header .logo{width:35vw;max-width:155px}nav a:first-child{display:none}nav{gap:13px;font-size:14px}nav .cta{font-size:13px;padding:11px 12px}
+.hero{background:linear-gradient(#07182aea, #091a30a6 36%,#091a3036 62%,#091a30de),url(assets/sea-dreamer-hero.avif) 55% 50%/cover}
+.flex{flex-direction:column;padding:42px 0;gap:30px}
+.copy{max-width:100%;text-align:center}.copy p{margin:auto;font-size:16px}h1{font-size:clamp(39px,10.8vw,62px);margin:12px 0 17px}
+.tabs{justify-content:center;gap:6px;margin:20px 0 9px}.tabs button{padding:12px 10px;font-size:clamp(12px,3.4vw,15px)}
+.stage{zoom:.72}.hint{font-size:12px}
+.ops{display:flex;flex-direction:column;gap:32px}.dashboard{width:100%;padding:16px}.line{gap:9px;font-size:14px}
+footer{flex-wrap:wrap;gap:12px}
+}
+@media(max-width:370px){.stage{zoom:.61}.tabs button{padding-inline:6px}nav{gap:8px;font-size:12px}}
+@media(min-width:1100px){.hero{background:linear-gradient(90deg,#061a30f5,#071e3680 43%,#071a3010 59%,#091a30 81%),linear-gradient(#06162c66,transparent 38%,#06162caa),url(assets/sea-dreamer-hero.avif) left center/82% 100% no-repeat}} @media(max-width:760px){.stage{left:3px}.watch{left:-10px}.tile.details{padding-left:32px}}</style></head><body><main><div class="hero" id="crew"><header class="wrap"><img class="logo" src="assets/hero.avif" alt="AboveDeck"><nav><a href="#crew">For crew</a><a href="#operators">Operators</a><a class="cta" href="https://abovedeck.us/#access">Join alpha</a></nav></header>
+<div class="wrap flex"><div class="copy"><div class="eyebrow">AboveDeck mobile</div><h1>Your next job<br>is <em>on the water.</em></h1><p>Find charter jobs near you, see who’s at the helm and rate the captains and vessels you’ve worked with.</p>
+<div class="tabs" aria-label="Preview features"><button>Find jobs</button><button>Rate captains</button><button>Rate vessels</button></div>
+<div class="hint">Try the phone and watch preview · Sample data</div></div>
+<div class="stage"><div class="phone"><div class="glass"><div class="status">9:41<i></i>5G ▰</div><img src="assets/hero.avif" class="logo" alt="AboveDeck"><div id="screen" aria-live="polite"></div><div class="btm"><div><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 21v-2a5 5 0 0 0-5-5H7a5 5 0 0 0-5 5v2M12 7a3.5 3.5 0 1 1-7 0 3.5 3.5 0 1 1 7 0Zm4-3a3.5 3.5 0 0 1 0 7m1 3q5 0 5 6v1"/></svg>Crew</div><div><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2ZM7 2v6m10-6v6M3 10h18M7 14h10l-2-2m2 5H7l2 2"/></svg>Calendar</div><div><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 17l-1-6 10-4 10 4-2 6M6 9V5h12v4M12 5V2m0 9v6M2 20q2 2 5 0t5 0 5 0 5 0"/></svg>Vessels</div><div><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 4H4v18h16V4h-4M8 2h8v4H8ZM8 10h8M8 14h3m-3 4h2m3-1 1.5 1.5L18 15"/></svg>Sea time</div></div></div></div>
+<div class="watch"><div class="case"><div class="glass"><b>ABOVEDECK</b> &nbsp; 9:41<div id="wrist"></div></div></div></div></div></div>
+</div><section id="operators"><div class="wrap ops"><div><div class="eyebrow">For operators</div><h2>All the tools you need in your pocket.</h2><p>Fill an open crew position, check a guest’s signature and confirm a deposit before you leave the dock. Your calendar keeps the whole fleet in view.</p><a class="cta" href="https://abovedeck.us/#features">Explore operator tools →</a></div>
+<div class="dashboard"><div class="cover">Today on the bay</div><div class="line"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2ZM7 2v6m10-6v6M3 10h18M7 14h10l-2-2m2 5H7l2 2"/></svg><b>Sunset charter</b><em>5 PM</em></div><div class="line"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 21v-2a5 5 0 0 0-5-5H7a5 5 0 0 0-5 5v2M12 7a3.5 3.5 0 1 1-7 0 3.5 3.5 0 1 1 7 0Zm4-3a3.5 3.5 0 0 1 0 7m1 3q5 0 5 6v1"/></svg><b>Crew</b><em>2 confirmed</em></div><div class="line"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14 3H4v18h16v-7M9 15l1-4 9-9 3 3-9 9-4 1Zm7-10 3 3M8 18h7"/></svg><b>Agreement</b><em>Signed</em></div><div class="line"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h16q2 0 2 2v10q0 2-2 2H4q-2 0-2-2V7q0-2 2-2ZM2 10h20M6 15h4m6 0h2"/></svg><b>Deposit</b><em>Received</em></div><small>Operator preview · Sample data</small></div></div></section></main>
+<footer class="wrap">© 2026 AboveDeck Services, LLC <a href="#crew">Back to crew ↑</a></footer>
+<script>
+const tabs=[...document.querySelectorAll('.tabs button')], phone=document.querySelector('#screen'),watch=document.querySelector('#wrist');
+const scores=[0,5,4];
+function show(i){
+ tabs.forEach((tab,n)=>tab.setAttribute('aria-pressed',n===i));
+ if(!i){
+ phone.innerHTML='<h3>Open crew jobs</h3><small>San Francisco Bay · This weekend</small><div class="tile"><img src="assets/sea-dreamer-hero.avif" alt="Motor yacht by the Golden Gate Bridge"><div class="details"><em>DECKHAND · $240</em><strong>Sea Dreamer</strong><small>Sat · 2–8 PM · Pier 40</small></div></div><div class="tile details"><em>CAPTAIN · $420</em><strong>North Star</strong><small>Sun · 10 AM–4 PM · Sausalito</small></div>';
+ watch.innerHTML='<strong>New job</strong><em>Deckhand</em><br>Sat · 2 PM<br><small>Pier 40 · $240</small>';return;
+ }
+ const name=i===1?'Capt. Maya Chen':'North Star';
+ phone.innerHTML='<h3>Rate your '+(i===1?'captain':'vessel')+'</h3><small>Sunday charter · Sausalito</small><div class="tile" style="text-align:center">'+(i===1?'<div class="portrait"></div>':'<img src="assets/hero-ocean-sail.avif" alt="North Star under sail">')+'<div class="details"><strong>'+name+'</strong><small>How was your trip?</small><div class="stars"></div><small>Tap a star to try a rating</small></div></div>';
+ const stars=phone.querySelector('.stars');
+ for(let j=1;j<=5;j++){const b=document.createElement('button');b.textContent='★';b.setAttribute('aria-label',j+' out of 5');b.onclick=()=>rate(j);stars.append(b)}
+ function rate(n){scores[i]=n;[...stars.children].forEach((b,k)=>{b.classList.toggle('off',k>=n);b.setAttribute('aria-pressed',k+1===n)});watch.innerHTML='<strong>'+name+'</strong><em>'+'★'.repeat(n)+'</em><br><small>'+n+' out of 5</small>'}
+ rate(scores[i]);
+}
+tabs.forEach((t,i)=>t.onclick=()=>show(i));show(0);
+</script></body></html>
