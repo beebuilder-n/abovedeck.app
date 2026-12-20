@@ -67,11 +67,87 @@ header{height:68px}header .logo{width:35vw;max-width:155px}nav a:first-child{dis
 footer{flex-wrap:wrap;gap:12px}
 }
 @media(max-width:370px){.stage{zoom:.61}.tabs button{padding-inline:6px}nav{gap:8px;font-size:12px}}
-@media(min-width:1100px){.hero{background:linear-gradient(90deg,#061a30f5,#071e3680 43%,#071a3010 59%,#091a30 81%),linear-gradient(#06162c66,transparent 38%,#06162caa),url(assets/sea-dreamer-hero.avif) left center/82% 100% no-repeat}} @media(max-width:760px){.stage{left:3px}.watch{left:-10px}.tile.details{padding-left:32px}}</style></head><body><main><div class="hero" id="crew"><header class="wrap"><img class="logo" src="assets/hero.avif" alt="AboveDeck"><nav><a href="#crew">For crew</a><a href="#operators">Operators</a><a class="cta" href="https://abovedeck.us/#access">Join alpha</a></nav></header>
+@media(min-width:1100px){.hero{background:linear-gradient(90deg,#061a30f5,#071e3680 43%,#071a3010 59%,#091a30 81%),linear-gradient(#06162c66,transparent 38%,#06162caa),url(assets/sea-dreamer-hero.avif) left center/82% 100% no-repeat}} @media(max-width:760px){.stage{left:3px}.watch{left:-10px}.tile.details{padding-left:32px}}</style><style>
+.site-wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: .42em;
+  color: #fff;
+  font: 700 clamp(13px, 1.3vw, 20px)/1 system-ui, sans-serif;
+  white-space: nowrap;
+}
+.site-wordmark > img {
+  display: block;
+  width: clamp(110px, 14vw, 200px);
+  height: auto;
+  flex: none;
+}
+.site-wordmark .site-labels {
+  display: inline-flex;
+  gap: .52em;
+  align-items: center;
+}
+.site-wordmark .site-labels a {
+  display: inline-flex;
+  align-items: center;
+  gap: .32em;
+  min-height: 44px;
+  color: #fff;
+  text-decoration: none;
+  text-shadow: 0 1px 4px #091a30;
+}
+.site-wordmark .site-labels a::before {
+  content: "//";
+  color: #e9c58a;
+}
+.site-wordmark .site-labels a:hover {
+  color: #e9c58a;
+  text-decoration: underline;
+}
+.site-wordmark .site-labels a:focus-visible {
+  outline: 2px solid #e9c58a;
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+.site-wordmark.compact {
+  font-size: 11px;
+}
+.site-wordmark.compact > img {
+  width: clamp(78px, 9vw, 122px);
+}
+.site-wordmark.in-phone {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  font-size: 11px;
+}
+.site-wordmark.in-phone > img {
+  width: 130px;
+}
+.site-wordmark.in-phone .site-labels a {
+  min-height: 30px;
+}
+@media (max-width: 760px) {
+  .site-wordmark > img {
+    width: clamp(90px, 25vw, 155px);
+  }
+}
+.phone .status { padding-bottom: 8px; }
+.phone .glass h3 { margin-top: 8px; }
+.phone .tile img { height: 124px; }
+@media (max-width: 1080px) {
+  header > nav > a:first-child { display: none; }
+}
+@media (max-width: 560px) {
+  header.wrap { min-height: 100px; height: auto; padding: 10px 0; flex-wrap: wrap; gap: 5px; }
+  header > nav { width: 100%; justify-content: flex-end; }
+}
+</style>
+</head><body><main><div class="hero" id="crew"><header class="wrap"><div class="site-wordmark"><img src="assets/hero.avif" alt="AboveDeck"><div class="site-labels"><a href="https://abovedeck.us/" title="U.S. Portal (E.U. coming soon)" aria-label="U.S. Portal (E.U. coming soon)">U.S.</a><a href="https://abovedeck.io/" title="Operating System" aria-label="Operating System">I/O</a><a href="https://abovedeck.app/" title="Mobile apps" aria-label="Mobile apps" aria-current="true">APP</a></div></div><nav><a href="#crew">For crew</a><a href="#operators">Operators</a><a class="cta" href="https://abovedeck.us/#access">Join alpha</a></nav></header>
 <div class="wrap flex"><div class="copy"><div class="eyebrow">AboveDeck mobile</div><h1>Your next job<br>is <em>on the water.</em></h1><p>Find charter jobs near you, see who’s at the helm and rate the captains and vessels you’ve worked with.</p>
 <div class="tabs" aria-label="Preview features"><button>Find jobs</button><button>Rate captains</button><button>Rate vessels</button></div>
 <div class="hint">Try the phone and watch preview · Sample data</div></div>
-<div class="stage"><div class="phone"><div class="glass"><div class="status">9:41<i></i>5G ▰</div><img src="assets/hero.avif" class="logo" alt="AboveDeck"><div id="screen" aria-live="polite"></div><div class="btm"><div><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 21v-2a5 5 0 0 0-5-5H7a5 5 0 0 0-5 5v2M12 7a3.5 3.5 0 1 1-7 0 3.5 3.5 0 1 1 7 0Zm4-3a3.5 3.5 0 0 1 0 7m1 3q5 0 5 6v1"/></svg>Crew</div><div><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2ZM7 2v6m10-6v6M3 10h18M7 14h10l-2-2m2 5H7l2 2"/></svg>Calendar</div><div><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 17l-1-6 10-4 10 4-2 6M6 9V5h12v4M12 5V2m0 9v6M2 20q2 2 5 0t5 0 5 0 5 0"/></svg>Vessels</div><div><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 4H4v18h16V4h-4M8 2h8v4H8ZM8 10h8M8 14h3m-3 4h2m3-1 1.5 1.5L18 15"/></svg>Sea time</div></div></div></div>
+<div class="stage"><div class="phone"><div class="glass"><div class="status">9:41<i></i>5G ▰</div><div class="site-wordmark compact in-phone"><img src="assets/hero.avif" alt="AboveDeck"><div class="site-labels"><a href="https://abovedeck.us/" title="U.S. Portal (E.U. coming soon)" aria-label="U.S. Portal (E.U. coming soon)">U.S.</a><a href="https://abovedeck.io/" title="Operating System" aria-label="Operating System">I/O</a><a href="https://abovedeck.app/" title="Mobile apps" aria-label="Mobile apps" aria-current="true">APP</a></div></div><div id="screen" aria-live="polite"></div><div class="btm"><div><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 21v-2a5 5 0 0 0-5-5H7a5 5 0 0 0-5 5v2M12 7a3.5 3.5 0 1 1-7 0 3.5 3.5 0 1 1 7 0Zm4-3a3.5 3.5 0 0 1 0 7m1 3q5 0 5 6v1"/></svg>Crew</div><div><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2ZM7 2v6m10-6v6M3 10h18M7 14h10l-2-2m2 5H7l2 2"/></svg>Calendar</div><div><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 17l-1-6 10-4 10 4-2 6M6 9V5h12v4M12 5V2m0 9v6M2 20q2 2 5 0t5 0 5 0 5 0"/></svg>Vessels</div><div><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 4H4v18h16V4h-4M8 2h8v4H8ZM8 10h8M8 14h3m-3 4h2m3-1 1.5 1.5L18 15"/></svg>Sea time</div></div></div></div>
 <div class="watch"><div class="case"><div class="glass"><b>ABOVEDECK</b> &nbsp; 9:41<div id="wrist"></div></div></div></div></div></div>
 </div><section id="operators"><div class="wrap ops"><div><div class="eyebrow">For operators</div><h2>All the tools you need in your pocket.</h2><p>Fill an open crew position, check a guest’s signature and confirm a deposit before you leave the dock. Your calendar keeps the whole fleet in view.</p><a class="cta" href="https://abovedeck.us/#features">Explore operator tools →</a></div>
 <div class="dashboard"><div class="cover">Today on the bay</div><div class="line"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2ZM7 2v6m10-6v6M3 10h18M7 14h10l-2-2m2 5H7l2 2"/></svg><b>Sunset charter</b><em>5 PM</em></div><div class="line"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 21v-2a5 5 0 0 0-5-5H7a5 5 0 0 0-5 5v2M12 7a3.5 3.5 0 1 1-7 0 3.5 3.5 0 1 1 7 0Zm4-3a3.5 3.5 0 0 1 0 7m1 3q5 0 5 6v1"/></svg><b>Crew</b><em>2 confirmed</em></div><div class="line"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14 3H4v18h16v-7M9 15l1-4 9-9 3 3-9 9-4 1Zm7-10 3 3M8 18h7"/></svg><b>Agreement</b><em>Signed</em></div><div class="line"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h16q2 0 2 2v10q0 2-2 2H4q-2 0-2-2V7q0-2 2-2ZM2 10h20M6 15h4m6 0h2"/></svg><b>Deposit</b><em>Received</em></div><small>Operator preview · Sample data</small></div></div></section></main>
