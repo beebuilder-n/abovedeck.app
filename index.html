@@ -414,7 +414,7 @@ footer{flex-wrap:wrap;gap:12px}
 <section id="access" class="wrap pad">
 <div><div class="kicker">Closed alpha</div><h2>Request alpha access</h2>
 <p>Tell us about your operation. Your email app will open with a draft for you to review and send.</p>
-<p>Email us directly<br><a href="mailto:wonderlustcharters@gmail.com">wonderlustcharters@gmail.com</a></p></div>
+<p>Email us directly<br><a href="mailto:admin@abovedeck.us">admin@abovedeck.us</a></p></div>
 <form id="request">
 <label>Full name<input autocapitalize="words" name="fullName" autocomplete="name" maxlength="100" required></label>
 <label>Email<input name="email" type="email" autocapitalize="none" spellcheck="false" autocomplete="email" maxlength="150" required></label>
@@ -471,7 +471,7 @@ document.querySelector('#request').onsubmit=function(e){
   e.preventDefault();
   const data=new FormData(this);
   const body=['Please include me in the AboveDeck alpha.','',data.get('fullName'),data.get('role'),data.get('email'),data.get('phone')].join('\r\n');
-  document.querySelector('#status').textContent='Send the draft in your email app to finish. If it did not open, email wonderlustcharters@gmail.com directly.';
-  location.href='mailto:wonderlustcharters@gmail.com?subject=AboveDeck%20alpha%20request&body='+encodeURIComponent(body);
+  document.querySelector('#status').textContent='Send the draft in your email app to finish. If it did not open, email admin@abovedeck.us directly.';
+  location.href='mailto:admin@abovedeck.us?subject=AboveDeck%20alpha%20request&body='+encodeURIComponent(body);
 };
 </script></body></html>
